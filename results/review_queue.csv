@@ -1,0 +1,33 @@
+record_id,month,site,activity,supplier,quantity,unit,factor_id,evidence_id,activity_factor,unit_factor,kg_per_unit,scope,vintage,source,review_state,document_type,issues,status,emissions_t
+ACT-0002,2025-01,North,Gas heating,Internal,19935,kWh,GAS,EV-0002,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,
+ACT-0019,2025-01,South,Purchased packaging,Maple Packaging,7735,kg,PACK,EV-0019,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,5.80125
+ACT-0037,2025-02,South,Gas heating,Internal,27451,kWh,GAS,,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,4.941179999999999
+ACT-0038,2025-02,South,Grid electricity,Utility,59238,kWh,GRID_S,EV-0038,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,33.173280000000005
+ACT-0057,2025-03,South,Fleet diesel,Internal,12158,L,DIESEL,EV-0057,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,32.58344
+ACT-0061,2025-03,South,Purchased packaging,Maple Packaging,8046,tonnes,PACK,EV-0061,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Unit mismatch,Quarantined,
+ACT-0074,2025-04,West,Purchased steel,Cobalt Steel,11466,kg,STEEL,,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,21.7854
+ACT-0076,2025-04,West,Purchased electronics,Nova Components,2028,kg,PARTS,EV-0076,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,8.5176
+ACT-0083,2025-04,South,Purchased electronics,Iris Circuits,-4285,kg,PARTS,EV-0083,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Invalid quantity,Quarantined,
+ACT-0095,2025-05,West,Purchased steel,Aster Metals,17189,kg,STEEL,EV-0095,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,32.659099999999995
+ACT-0097,2025-05,West,Purchased electronics,Iris Circuits,3133,kg,UNKNOWN,EV-0097,,,,,,,Reviewed,Purchase record,Unknown factor,Quarantined,
+ACT-0111,2025-06,North,Purchased electronics,Iris Circuits,3816,kg,PARTS,,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,16.0272
+ACT-0114,2025-06,West,Gas heating,Internal,11813,kWh,GAS,EV-0114,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,2.1263400000000003
+ACT-0122,2025-06,South,Grid electricity,Utility,58144,tonnes,GRID_S,EV-0122,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,Unit mismatch,Quarantined,
+ACT-0127,2025-07,North,Fleet diesel,Internal,9731,L,DIESEL,EV-0127,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,
+ACT-0133,2025-07,North,Purchased textiles,Grove Textiles,3599,kg,TEXT,EV-0133,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,9.3574
+ACT-0148,2025-08,North,Fleet diesel,Internal,11607,L,DIESEL,,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,31.10676
+ACT-0152,2025-08,North,Purchased packaging,Harbor Cartons,8806,kg,PACK,EV-0152,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,6.6045
+ACT-0166,2025-08,South,Purchased packaging,Harbor Cartons,-9149,kg,PACK,EV-0166,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Invalid quantity,Quarantined,
+ACT-0171,2025-09,North,Grid electricity,Utility,53017,kWh,GRID_N,EV-0171,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,22.267139999999998
+ACT-0183,2025-09,South,Fleet diesel,Internal,14734,tonnes,DIESEL,EV-0183,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Unit mismatch,Quarantined,
+ACT-0185,2025-09,South,Grid electricity,Utility,56254,kWh,GRID_S,,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,31.50224
+ACT-0190,2025-10,North,Fleet diesel,Internal,10864,L,DIESEL,EV-0190,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,29.11552
+ACT-0194,2025-10,North,Purchased packaging,Harbor Cartons,9363,kg,UNKNOWN,EV-0194,,,,,,,Reviewed,Purchase record,Unknown factor,Quarantined,
+ACT-0209,2025-10,South,Purchased electronics,Iris Circuits,4078,kg,PARTS,EV-0209,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,17.1276
+ACT-0222,2025-11,West,Purchased packaging,Harbor Cartons,6929,kg,PACK,,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,5.19675
+ACT-0228,2025-11,South,Purchased steel,Cobalt Steel,19524,kg,STEEL,EV-0228,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,37.0956
+ACT-0244,2025-12,West,Purchased electronics,Nova Components,2297,tonnes,PARTS,EV-0244,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Unit mismatch,Quarantined,
+ACT-0247,2025-12,South,Gas heating,Internal,26769,kWh,GAS,EV-0247,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,4.81842
+ACT-0249,2025-12,South,Purchased steel,Aster Metals,-29987,kg,STEEL,EV-0249,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Invalid quantity,Quarantined,
+ACT-0127,2025-07,North,Fleet diesel,Internal,9731,L,DIESEL,EV-0127,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,
+ACT-0002,2025-01,North,Gas heating,Internal,19935,kWh,GAS,EV-0002,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,

@@ -1,0 +1,255 @@
+record_id,month,site,activity,supplier,quantity,unit,factor_id,evidence_id,activity_factor,unit_factor,kg_per_unit,scope,vintage,source,review_state,document_type,issues,status,emissions_t
+ACT-0001,2025-01,North,Fleet diesel,Internal,11368,L,DIESEL,EV-0001,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.466240000000003
+ACT-0002,2025-01,North,Gas heating,Internal,19935,kWh,GAS,EV-0002,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,
+ACT-0003,2025-01,North,Grid electricity,Utility,45408,kWh,GRID_N,EV-0003,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,19.071360000000002
+ACT-0004,2025-01,North,Purchased steel,Cobalt Steel,14004,kg,STEEL,EV-0004,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,26.607599999999998
+ACT-0005,2025-01,North,Purchased packaging,Maple Packaging,6341,kg,PACK,EV-0005,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.75575
+ACT-0006,2025-01,North,Purchased electronics,Nova Components,2710,kg,PARTS,EV-0006,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.382
+ACT-0007,2025-01,North,Purchased textiles,Grove Textiles,3611,kg,TEXT,EV-0007,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.3886
+ACT-0008,2025-01,West,Fleet diesel,Internal,7928,L,DIESEL,EV-0008,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.247040000000002
+ACT-0009,2025-01,West,Gas heating,Internal,17663,kWh,GAS,EV-0009,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.17934
+ACT-0010,2025-01,West,Grid electricity,Utility,34067,kWh,GRID_W,EV-0010,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.15407
+ACT-0011,2025-01,West,Purchased steel,Aster Metals,17903,kg,STEEL,EV-0011,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,34.015699999999995
+ACT-0012,2025-01,West,Purchased packaging,Harbor Cartons,6809,kg,PACK,EV-0012,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.10675
+ACT-0013,2025-01,West,Purchased electronics,Iris Circuits,2482,kg,PARTS,EV-0013,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.4244
+ACT-0014,2025-01,West,Purchased textiles,Lumen Fibers,3117,kg,TEXT,EV-0014,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,8.1042
+ACT-0015,2025-01,South,Fleet diesel,Internal,13675,L,DIESEL,EV-0015,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,36.649
+ACT-0016,2025-01,South,Gas heating,Internal,27291,kWh,GAS,EV-0016,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.91238
+ACT-0017,2025-01,South,Grid electricity,Utility,53735,kWh,GRID_S,EV-0017,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.091600000000003
+ACT-0018,2025-01,South,Purchased steel,Cobalt Steel,18386,kg,STEEL,EV-0018,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,34.9334
+ACT-0019,2025-01,South,Purchased packaging,Maple Packaging,7735,kg,PACK,EV-0019,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,5.80125
+ACT-0020,2025-01,South,Purchased electronics,Nova Components,2750,kg,PARTS,EV-0020,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.55
+ACT-0021,2025-01,South,Purchased textiles,Grove Textiles,4251,kg,TEXT,EV-0021,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.0526
+ACT-0022,2025-02,North,Fleet diesel,Internal,11523,L,DIESEL,EV-0022,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.881640000000004
+ACT-0023,2025-02,North,Gas heating,Internal,20387,kWh,GAS,EV-0023,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.66966
+ACT-0024,2025-02,North,Grid electricity,Utility,44031,kWh,GRID_N,EV-0024,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,18.49302
+ACT-0025,2025-02,North,Purchased steel,Aster Metals,26634,kg,STEEL,EV-0025,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,50.6046
+ACT-0026,2025-02,North,Purchased packaging,Harbor Cartons,8167,kg,PACK,EV-0026,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,6.12525
+ACT-0027,2025-02,North,Purchased electronics,Iris Circuits,3158,kg,PARTS,EV-0027,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,13.2636
+ACT-0028,2025-02,North,Purchased textiles,Lumen Fibers,3793,kg,TEXT,EV-0028,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.8618
+ACT-0029,2025-02,West,Fleet diesel,Internal,9534,L,DIESEL,EV-0029,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,25.55112
+ACT-0030,2025-02,West,Gas heating,Internal,17382,kWh,GAS,EV-0030,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.1287599999999998
+ACT-0031,2025-02,West,Grid electricity,Utility,41230,kWh,GRID_W,EV-0031,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,8.658299999999999
+ACT-0032,2025-02,West,Purchased steel,Cobalt Steel,12662,kg,STEEL,EV-0032,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,24.0578
+ACT-0033,2025-02,West,Purchased packaging,Maple Packaging,4842,kg,PACK,EV-0033,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,3.6315
+ACT-0034,2025-02,West,Purchased electronics,Nova Components,2316,kg,PARTS,EV-0034,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.7272
+ACT-0035,2025-02,West,Purchased textiles,Grove Textiles,2563,kg,TEXT,EV-0035,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,6.6638
+ACT-0036,2025-02,South,Fleet diesel,Internal,13365,L,DIESEL,EV-0036,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,35.818200000000004
+ACT-0037,2025-02,South,Gas heating,Internal,27451,kWh,GAS,,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,4.941179999999999
+ACT-0038,2025-02,South,Grid electricity,Utility,59238,kWh,GRID_S,EV-0038,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,33.173280000000005
+ACT-0039,2025-02,South,Purchased steel,Aster Metals,31300,kg,STEEL,EV-0039,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,59.47
+ACT-0040,2025-02,South,Purchased packaging,Harbor Cartons,10389,kg,PACK,EV-0040,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.79175
+ACT-0041,2025-02,South,Purchased electronics,Iris Circuits,4406,kg,PARTS,EV-0041,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,18.505200000000002
+ACT-0042,2025-02,South,Purchased textiles,Lumen Fibers,4491,kg,TEXT,EV-0042,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.6766
+ACT-0043,2025-03,North,Fleet diesel,Internal,10282,L,DIESEL,EV-0043,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,27.555760000000003
+ACT-0044,2025-03,North,Gas heating,Internal,18894,kWh,GAS,EV-0044,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.40092
+ACT-0045,2025-03,North,Grid electricity,Utility,43159,kWh,GRID_N,EV-0045,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,18.12678
+ACT-0046,2025-03,North,Purchased steel,Cobalt Steel,14038,kg,STEEL,EV-0046,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,26.672199999999997
+ACT-0047,2025-03,North,Purchased packaging,Maple Packaging,5425,kg,PACK,EV-0047,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.06875
+ACT-0048,2025-03,North,Purchased electronics,Nova Components,2461,kg,PARTS,EV-0048,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.336200000000002
+ACT-0049,2025-03,North,Purchased textiles,Grove Textiles,3407,kg,TEXT,EV-0049,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,8.8582
+ACT-0050,2025-03,West,Fleet diesel,Internal,8515,L,DIESEL,EV-0050,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,22.8202
+ACT-0051,2025-03,West,Gas heating,Internal,15424,kWh,GAS,EV-0051,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.7763199999999997
+ACT-0052,2025-03,West,Grid electricity,Utility,35723,kWh,GRID_W,EV-0052,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.50183
+ACT-0053,2025-03,West,Purchased steel,Aster Metals,18126,kg,STEEL,EV-0053,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,34.4394
+ACT-0054,2025-03,West,Purchased packaging,Harbor Cartons,7513,kg,PACK,EV-0054,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.63475
+ACT-0055,2025-03,West,Purchased electronics,Iris Circuits,2899,kg,PARTS,EV-0055,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.1758
+ACT-0056,2025-03,West,Purchased textiles,Lumen Fibers,3448,kg,TEXT,EV-0056,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,8.9648
+ACT-0057,2025-03,South,Fleet diesel,Internal,12158,L,DIESEL,EV-0057,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,32.58344
+ACT-0058,2025-03,South,Gas heating,Internal,25193,kWh,GAS,EV-0058,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.53474
+ACT-0059,2025-03,South,Grid electricity,Utility,52947,kWh,GRID_S,EV-0059,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,29.650320000000004
+ACT-0060,2025-03,South,Purchased steel,Cobalt Steel,17479,kg,STEEL,EV-0060,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,33.2101
+ACT-0061,2025-03,South,Purchased packaging,Maple Packaging,8046,tonnes,PACK,EV-0061,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Unit mismatch,Quarantined,
+ACT-0062,2025-03,South,Purchased electronics,Nova Components,3225,kg,PARTS,EV-0062,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,13.545
+ACT-0063,2025-03,South,Purchased textiles,Grove Textiles,4014,kg,TEXT,EV-0063,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.436399999999999
+ACT-0064,2025-04,North,Fleet diesel,Internal,11487,L,DIESEL,EV-0064,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.785160000000005
+ACT-0065,2025-04,North,Gas heating,Internal,20130,kWh,GAS,EV-0065,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.6234
+ACT-0066,2025-04,North,Grid electricity,Utility,51180,kWh,GRID_N,EV-0066,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.4956
+ACT-0067,2025-04,North,Purchased steel,Aster Metals,22439,kg,STEEL,EV-0067,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,42.6341
+ACT-0068,2025-04,North,Purchased packaging,Harbor Cartons,7545,kg,PACK,EV-0068,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.65875
+ACT-0069,2025-04,North,Purchased electronics,Iris Circuits,3345,kg,PARTS,EV-0069,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,14.049
+ACT-0070,2025-04,North,Purchased textiles,Lumen Fibers,3966,kg,TEXT,EV-0070,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.3116
+ACT-0071,2025-04,West,Fleet diesel,Internal,8190,L,DIESEL,EV-0071,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.9492
+ACT-0072,2025-04,West,Gas heating,Internal,16462,kWh,GAS,EV-0072,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.96316
+ACT-0073,2025-04,West,Grid electricity,Utility,41869,kWh,GRID_W,EV-0073,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,8.792489999999999
+ACT-0074,2025-04,West,Purchased steel,Cobalt Steel,11466,kg,STEEL,,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,21.7854
+ACT-0075,2025-04,West,Purchased packaging,Maple Packaging,4979,kg,PACK,EV-0075,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,3.73425
+ACT-0076,2025-04,West,Purchased electronics,Nova Components,2028,kg,PARTS,EV-0076,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,8.5176
+ACT-0077,2025-04,West,Purchased textiles,Grove Textiles,2903,kg,TEXT,EV-0077,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.5478000000000005
+ACT-0078,2025-04,South,Fleet diesel,Internal,13070,L,DIESEL,EV-0078,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,35.0276
+ACT-0079,2025-04,South,Gas heating,Internal,21061,kWh,GAS,EV-0079,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.7909800000000002
+ACT-0080,2025-04,South,Grid electricity,Utility,54097,kWh,GRID_S,EV-0080,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.294320000000003
+ACT-0081,2025-04,South,Purchased steel,Aster Metals,29224,kg,STEEL,EV-0081,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,55.5256
+ACT-0082,2025-04,South,Purchased packaging,Harbor Cartons,9619,kg,PACK,EV-0082,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.21425
+ACT-0083,2025-04,South,Purchased electronics,Iris Circuits,-4285,kg,PARTS,EV-0083,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Invalid quantity,Quarantined,
+ACT-0084,2025-04,South,Purchased textiles,Lumen Fibers,5521,kg,TEXT,EV-0084,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,14.3546
+ACT-0085,2025-05,North,Fleet diesel,Internal,10734,L,DIESEL,EV-0085,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,28.767120000000002
+ACT-0086,2025-05,North,Gas heating,Internal,16135,kWh,GAS,EV-0086,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.9042999999999997
+ACT-0087,2025-05,North,Grid electricity,Utility,53732,kWh,GRID_N,EV-0087,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,22.567439999999998
+ACT-0088,2025-05,North,Purchased steel,Cobalt Steel,15034,kg,STEEL,EV-0088,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,28.5646
+ACT-0089,2025-05,North,Purchased packaging,Maple Packaging,5411,kg,PACK,EV-0089,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.05825
+ACT-0090,2025-05,North,Purchased electronics,Nova Components,2317,kg,PARTS,EV-0090,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.731399999999999
+ACT-0091,2025-05,North,Purchased textiles,Grove Textiles,2991,kg,TEXT,EV-0091,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.7766
+ACT-0092,2025-05,West,Fleet diesel,Internal,9069,L,DIESEL,EV-0092,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,24.304920000000003
+ACT-0093,2025-05,West,Gas heating,Internal,14810,kWh,GAS,EV-0093,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.6658
+ACT-0094,2025-05,West,Grid electricity,Utility,37683,kWh,GRID_W,EV-0094,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.913429999999999
+ACT-0095,2025-05,West,Purchased steel,Aster Metals,17189,kg,STEEL,EV-0095,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,32.659099999999995
+ACT-0096,2025-05,West,Purchased packaging,Harbor Cartons,6607,kg,PACK,EV-0096,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.95525
+ACT-0097,2025-05,West,Purchased electronics,Iris Circuits,3133,kg,UNKNOWN,EV-0097,,,,,,,Reviewed,Purchase record,Unknown factor,Quarantined,
+ACT-0098,2025-05,West,Purchased textiles,Lumen Fibers,3383,kg,TEXT,EV-0098,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,8.795800000000002
+ACT-0099,2025-05,South,Fleet diesel,Internal,14692,L,DIESEL,EV-0099,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,39.37456
+ACT-0100,2025-05,South,Gas heating,Internal,22558,kWh,GAS,EV-0100,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.06044
+ACT-0101,2025-05,South,Grid electricity,Utility,50847,kWh,GRID_S,EV-0101,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,28.474320000000002
+ACT-0102,2025-05,South,Purchased steel,Cobalt Steel,18954,kg,STEEL,EV-0102,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,36.0126
+ACT-0103,2025-05,South,Purchased packaging,Maple Packaging,7514,kg,PACK,EV-0103,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.6355
+ACT-0104,2025-05,South,Purchased electronics,Nova Components,3148,kg,PARTS,EV-0104,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,13.2216
+ACT-0105,2025-05,South,Purchased textiles,Grove Textiles,3738,kg,TEXT,EV-0105,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.718800000000002
+ACT-0106,2025-06,North,Fleet diesel,Internal,11372,L,DIESEL,EV-0106,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.476960000000002
+ACT-0107,2025-06,North,Gas heating,Internal,14508,kWh,GAS,EV-0107,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.61144
+ACT-0108,2025-06,North,Grid electricity,Utility,47248,kWh,GRID_N,EV-0108,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,19.84416
+ACT-0109,2025-06,North,Purchased steel,Aster Metals,23733,kg,STEEL,EV-0109,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,45.092699999999994
+ACT-0110,2025-06,North,Purchased packaging,Harbor Cartons,9426,kg,PACK,EV-0110,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.0695
+ACT-0111,2025-06,North,Purchased electronics,Iris Circuits,3816,kg,PARTS,,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,16.0272
+ACT-0112,2025-06,North,Purchased textiles,Lumen Fibers,3961,kg,TEXT,EV-0112,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.2986
+ACT-0113,2025-06,West,Fleet diesel,Internal,8801,L,DIESEL,EV-0113,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,23.58668
+ACT-0114,2025-06,West,Gas heating,Internal,11813,kWh,GAS,EV-0114,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,2.1263400000000003
+ACT-0115,2025-06,West,Grid electricity,Utility,42203,kWh,GRID_W,EV-0115,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,8.86263
+ACT-0116,2025-06,West,Purchased steel,Cobalt Steel,13067,kg,STEEL,EV-0116,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,24.8273
+ACT-0117,2025-06,West,Purchased packaging,Maple Packaging,4568,kg,PACK,EV-0117,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,3.426
+ACT-0118,2025-06,West,Purchased electronics,Nova Components,2149,kg,PARTS,EV-0118,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.0258
+ACT-0119,2025-06,West,Purchased textiles,Grove Textiles,2709,kg,TEXT,EV-0119,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.0434
+ACT-0120,2025-06,South,Fleet diesel,Internal,12100,L,DIESEL,EV-0120,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,32.428000000000004
+ACT-0121,2025-06,South,Gas heating,Internal,20410,kWh,GAS,EV-0121,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.6737999999999995
+ACT-0122,2025-06,South,Grid electricity,Utility,58144,tonnes,GRID_S,EV-0122,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,Unit mismatch,Quarantined,
+ACT-0123,2025-06,South,Purchased steel,Aster Metals,30726,kg,STEEL,EV-0123,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,58.3794
+ACT-0124,2025-06,South,Purchased packaging,Harbor Cartons,10274,kg,PACK,EV-0124,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.7055
+ACT-0125,2025-06,South,Purchased electronics,Iris Circuits,3697,kg,PARTS,EV-0125,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,15.527400000000002
+ACT-0126,2025-06,South,Purchased textiles,Lumen Fibers,4827,kg,TEXT,EV-0126,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.5502
+ACT-0127,2025-07,North,Fleet diesel,Internal,9731,L,DIESEL,EV-0127,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,
+ACT-0128,2025-07,North,Gas heating,Internal,19082,kWh,GAS,EV-0128,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.43476
+ACT-0129,2025-07,North,Grid electricity,Utility,52363,kWh,GRID_N,EV-0129,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.992459999999998
+ACT-0130,2025-07,North,Purchased steel,Cobalt Steel,16194,kg,STEEL,EV-0130,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,30.7686
+ACT-0131,2025-07,North,Purchased packaging,Maple Packaging,5723,kg,PACK,EV-0131,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.29225
+ACT-0132,2025-07,North,Purchased electronics,Nova Components,2324,kg,PARTS,EV-0132,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.760800000000001
+ACT-0133,2025-07,North,Purchased textiles,Grove Textiles,3599,kg,TEXT,EV-0133,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,9.3574
+ACT-0134,2025-07,West,Fleet diesel,Internal,9744,L,DIESEL,EV-0134,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,26.11392
+ACT-0135,2025-07,West,Gas heating,Internal,12464,kWh,GAS,EV-0135,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.24352
+ACT-0136,2025-07,West,Grid electricity,Utility,38271,kWh,GRID_W,EV-0136,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,8.03691
+ACT-0137,2025-07,West,Purchased steel,Aster Metals,17215,kg,STEEL,EV-0137,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,32.7085
+ACT-0138,2025-07,West,Purchased packaging,Harbor Cartons,7225,kg,PACK,EV-0138,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.41875
+ACT-0139,2025-07,West,Purchased electronics,Iris Circuits,2979,kg,PARTS,EV-0139,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.511800000000001
+ACT-0140,2025-07,West,Purchased textiles,Lumen Fibers,3060,kg,TEXT,EV-0140,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.956
+ACT-0141,2025-07,South,Fleet diesel,Internal,13122,L,DIESEL,EV-0141,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,35.166959999999996
+ACT-0142,2025-07,South,Gas heating,Internal,21008,kWh,GAS,EV-0142,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.78144
+ACT-0143,2025-07,South,Grid electricity,Utility,54352,kWh,GRID_S,EV-0143,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.437120000000004
+ACT-0144,2025-07,South,Purchased steel,Cobalt Steel,19609,kg,STEEL,EV-0144,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,37.2571
+ACT-0145,2025-07,South,Purchased packaging,Maple Packaging,7067,kg,PACK,EV-0145,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.30025
+ACT-0146,2025-07,South,Purchased electronics,Nova Components,2904,kg,PARTS,EV-0146,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.196800000000001
+ACT-0147,2025-07,South,Purchased textiles,Grove Textiles,3997,kg,TEXT,EV-0147,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.3922
+ACT-0148,2025-08,North,Fleet diesel,Internal,11607,L,DIESEL,,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,31.10676
+ACT-0149,2025-08,North,Gas heating,Internal,17266,kWh,GAS,EV-0149,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.10788
+ACT-0150,2025-08,North,Grid electricity,Utility,45831,kWh,GRID_N,EV-0150,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,19.24902
+ACT-0151,2025-08,North,Purchased steel,Aster Metals,26852,kg,STEEL,EV-0151,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,51.0188
+ACT-0152,2025-08,North,Purchased packaging,Harbor Cartons,8806,kg,PACK,EV-0152,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,6.6045
+ACT-0153,2025-08,North,Purchased electronics,Iris Circuits,3448,kg,PARTS,EV-0153,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,14.4816
+ACT-0154,2025-08,North,Purchased textiles,Lumen Fibers,4218,kg,TEXT,EV-0154,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.966800000000001
+ACT-0155,2025-08,West,Fleet diesel,Internal,8000,L,DIESEL,EV-0155,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.44
+ACT-0156,2025-08,West,Gas heating,Internal,13897,kWh,GAS,EV-0156,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.5014600000000002
+ACT-0157,2025-08,West,Grid electricity,Utility,36908,kWh,GRID_W,EV-0157,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.750679999999999
+ACT-0158,2025-08,West,Purchased steel,Cobalt Steel,12254,kg,STEEL,EV-0158,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,23.2826
+ACT-0159,2025-08,West,Purchased packaging,Maple Packaging,4489,kg,PACK,EV-0159,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,3.36675
+ACT-0160,2025-08,West,Purchased electronics,Nova Components,1940,kg,PARTS,EV-0160,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,8.148
+ACT-0161,2025-08,West,Purchased textiles,Grove Textiles,2368,kg,TEXT,EV-0161,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,6.1568000000000005
+ACT-0162,2025-08,South,Fleet diesel,Internal,13615,L,DIESEL,EV-0162,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,36.488200000000006
+ACT-0163,2025-08,South,Gas heating,Internal,20868,kWh,GAS,EV-0163,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.7562399999999996
+ACT-0164,2025-08,South,Grid electricity,Utility,63205,kWh,GRID_S,EV-0164,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,35.394800000000004
+ACT-0165,2025-08,South,Purchased steel,Aster Metals,31286,kg,STEEL,EV-0165,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,59.4434
+ACT-0166,2025-08,South,Purchased packaging,Harbor Cartons,-9149,kg,PACK,EV-0166,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Invalid quantity,Quarantined,
+ACT-0167,2025-08,South,Purchased electronics,Iris Circuits,3936,kg,PARTS,EV-0167,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,16.531200000000002
+ACT-0168,2025-08,South,Purchased textiles,Lumen Fibers,5244,kg,TEXT,EV-0168,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,13.6344
+ACT-0169,2025-09,North,Fleet diesel,Internal,10246,L,DIESEL,EV-0169,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,27.459280000000003
+ACT-0170,2025-09,North,Gas heating,Internal,18144,kWh,GAS,EV-0170,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.26592
+ACT-0171,2025-09,North,Grid electricity,Utility,53017,kWh,GRID_N,EV-0171,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,22.267139999999998
+ACT-0172,2025-09,North,Purchased steel,Cobalt Steel,15256,kg,STEEL,EV-0172,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,28.986399999999996
+ACT-0173,2025-09,North,Purchased packaging,Maple Packaging,5961,kg,PACK,EV-0173,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.47075
+ACT-0174,2025-09,North,Purchased electronics,Nova Components,2778,kg,PARTS,EV-0174,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.6676
+ACT-0175,2025-09,North,Purchased textiles,Grove Textiles,3544,kg,TEXT,EV-0175,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.2144
+ACT-0176,2025-09,West,Fleet diesel,Internal,8146,L,DIESEL,EV-0176,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.831280000000003
+ACT-0177,2025-09,West,Gas heating,Internal,14380,kWh,GAS,EV-0177,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.5884
+ACT-0178,2025-09,West,Grid electricity,Utility,37765,kWh,GRID_W,EV-0178,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.93065
+ACT-0179,2025-09,West,Purchased steel,Aster Metals,18848,kg,STEEL,EV-0179,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,35.8112
+ACT-0180,2025-09,West,Purchased packaging,Harbor Cartons,6746,kg,PACK,EV-0180,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.0595
+ACT-0181,2025-09,West,Purchased electronics,Iris Circuits,2954,kg,PARTS,EV-0181,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.4068
+ACT-0182,2025-09,West,Purchased textiles,Lumen Fibers,3500,kg,TEXT,EV-0182,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.1
+ACT-0183,2025-09,South,Fleet diesel,Internal,14734,tonnes,DIESEL,EV-0183,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Unit mismatch,Quarantined,
+ACT-0184,2025-09,South,Gas heating,Internal,21578,kWh,GAS,EV-0184,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.88404
+ACT-0185,2025-09,South,Grid electricity,Utility,56254,kWh,GRID_S,,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,31.50224
+ACT-0186,2025-09,South,Purchased steel,Cobalt Steel,17306,kg,STEEL,EV-0186,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,32.8814
+ACT-0187,2025-09,South,Purchased packaging,Maple Packaging,7825,kg,PACK,EV-0187,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.86875
+ACT-0188,2025-09,South,Purchased electronics,Nova Components,2932,kg,PARTS,EV-0188,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.3144
+ACT-0189,2025-09,South,Purchased textiles,Grove Textiles,3666,kg,TEXT,EV-0189,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.531600000000001
+ACT-0190,2025-10,North,Fleet diesel,Internal,10864,L,DIESEL,EV-0190,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,29.11552
+ACT-0191,2025-10,North,Gas heating,Internal,20803,kWh,GAS,EV-0191,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.7445399999999998
+ACT-0192,2025-10,North,Grid electricity,Utility,45449,kWh,GRID_N,EV-0192,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,19.088579999999997
+ACT-0193,2025-10,North,Purchased steel,Aster Metals,22559,kg,STEEL,EV-0193,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,42.8621
+ACT-0194,2025-10,North,Purchased packaging,Harbor Cartons,9363,kg,UNKNOWN,EV-0194,,,,,,,Reviewed,Purchase record,Unknown factor,Quarantined,
+ACT-0195,2025-10,North,Purchased electronics,Iris Circuits,3452,kg,PARTS,EV-0195,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,14.498400000000002
+ACT-0196,2025-10,North,Purchased textiles,Lumen Fibers,4564,kg,TEXT,EV-0196,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.8664
+ACT-0197,2025-10,West,Fleet diesel,Internal,8906,L,DIESEL,EV-0197,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,23.868080000000003
+ACT-0198,2025-10,West,Gas heating,Internal,15131,kWh,GAS,EV-0198,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.72358
+ACT-0199,2025-10,West,Grid electricity,Utility,43001,kWh,GRID_W,EV-0199,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,9.030209999999999
+ACT-0200,2025-10,West,Purchased steel,Cobalt Steel,12968,kg,STEEL,EV-0200,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,24.639199999999995
+ACT-0201,2025-10,West,Purchased packaging,Maple Packaging,5340,kg,PACK,EV-0201,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.005
+ACT-0202,2025-10,West,Purchased electronics,Nova Components,2293,kg,PARTS,EV-0202,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.630600000000001
+ACT-0203,2025-10,West,Purchased textiles,Grove Textiles,2861,kg,TEXT,EV-0203,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.4386
+ACT-0204,2025-10,South,Fleet diesel,Internal,12143,L,DIESEL,EV-0204,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,32.543240000000004
+ACT-0205,2025-10,South,Gas heating,Internal,25352,kWh,GAS,EV-0205,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.563359999999999
+ACT-0206,2025-10,South,Grid electricity,Utility,53643,kWh,GRID_S,EV-0206,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,30.040080000000003
+ACT-0207,2025-10,South,Purchased steel,Aster Metals,28116,kg,STEEL,EV-0207,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,53.420399999999994
+ACT-0208,2025-10,South,Purchased packaging,Harbor Cartons,9120,kg,PACK,EV-0208,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,6.84
+ACT-0209,2025-10,South,Purchased electronics,Iris Circuits,4078,kg,PARTS,EV-0209,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,17.1276
+ACT-0210,2025-10,South,Purchased textiles,Lumen Fibers,5627,kg,TEXT,EV-0210,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,14.6302
+ACT-0211,2025-11,North,Fleet diesel,Internal,10380,L,DIESEL,EV-0211,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,27.8184
+ACT-0212,2025-11,North,Gas heating,Internal,24034,kWh,GAS,EV-0212,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.3261199999999995
+ACT-0213,2025-11,North,Grid electricity,Utility,47482,kWh,GRID_N,EV-0213,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,19.942439999999998
+ACT-0214,2025-11,North,Purchased steel,Cobalt Steel,14723,kg,STEEL,EV-0214,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,27.973699999999997
+ACT-0215,2025-11,North,Purchased packaging,Maple Packaging,6659,kg,PACK,EV-0215,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.99425
+ACT-0216,2025-11,North,Purchased electronics,Nova Components,2909,kg,PARTS,EV-0216,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,12.2178
+ACT-0217,2025-11,North,Purchased textiles,Grove Textiles,3344,kg,TEXT,EV-0217,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,8.6944
+ACT-0218,2025-11,West,Fleet diesel,Internal,9261,L,DIESEL,EV-0218,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,24.819480000000002
+ACT-0219,2025-11,West,Gas heating,Internal,16509,kWh,GAS,EV-0219,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,2.9716199999999997
+ACT-0220,2025-11,West,Grid electricity,Utility,36526,kWh,GRID_W,EV-0220,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.67046
+ACT-0221,2025-11,West,Purchased steel,Aster Metals,21360,kg,STEEL,EV-0221,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,40.584
+ACT-0222,2025-11,West,Purchased packaging,Harbor Cartons,6929,kg,PACK,,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,,,Evidence missing or pending review,Provisional,5.19675
+ACT-0223,2025-11,West,Purchased electronics,Iris Circuits,2828,kg,PARTS,EV-0223,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,11.877600000000001
+ACT-0224,2025-11,West,Purchased textiles,Lumen Fibers,3560,kg,TEXT,EV-0224,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.256
+ACT-0225,2025-11,South,Fleet diesel,Internal,11797,L,DIESEL,EV-0225,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,31.61596
+ACT-0226,2025-11,South,Gas heating,Internal,27545,kWh,GAS,EV-0226,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.958099999999999
+ACT-0227,2025-11,South,Grid electricity,Utility,57639,kWh,GRID_S,EV-0227,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,32.277840000000005
+ACT-0228,2025-11,South,Purchased steel,Cobalt Steel,19524,kg,STEEL,EV-0228,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Pending,Purchase record,Evidence missing or pending review,Provisional,37.0956
+ACT-0229,2025-11,South,Purchased packaging,Maple Packaging,6608,kg,PACK,EV-0229,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,4.956
+ACT-0230,2025-11,South,Purchased electronics,Nova Components,3465,kg,PARTS,EV-0230,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,14.553
+ACT-0231,2025-11,South,Purchased textiles,Grove Textiles,3561,kg,TEXT,EV-0231,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,9.2586
+ACT-0232,2025-12,North,Fleet diesel,Internal,10171,L,DIESEL,EV-0232,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,27.258280000000003
+ACT-0233,2025-12,North,Gas heating,Internal,24343,kWh,GAS,EV-0233,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,4.38174
+ACT-0234,2025-12,North,Grid electricity,Utility,50018,kWh,GRID_N,EV-0234,Grid electricity,kWh,0.42,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,21.007559999999998
+ACT-0235,2025-12,North,Purchased steel,Aster Metals,22475,kg,STEEL,EV-0235,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,42.7025
+ACT-0236,2025-12,North,Purchased packaging,Harbor Cartons,7725,kg,PACK,EV-0236,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,5.79375
+ACT-0237,2025-12,North,Purchased electronics,Iris Circuits,3828,kg,PARTS,EV-0237,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,16.0776
+ACT-0238,2025-12,North,Purchased textiles,Lumen Fibers,3944,kg,TEXT,EV-0238,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,10.2544
+ACT-0239,2025-12,West,Fleet diesel,Internal,9000,L,DIESEL,EV-0239,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,24.12
+ACT-0240,2025-12,West,Gas heating,Internal,19586,kWh,GAS,EV-0240,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,3.52548
+ACT-0241,2025-12,West,Grid electricity,Utility,37656,kWh,GRID_W,EV-0241,Grid electricity,kWh,0.21,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,7.90776
+ACT-0242,2025-12,West,Purchased steel,Cobalt Steel,12241,kg,STEEL,EV-0242,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,23.2579
+ACT-0243,2025-12,West,Purchased packaging,Maple Packaging,4826,kg,PACK,EV-0243,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,3.6195
+ACT-0244,2025-12,West,Purchased electronics,Nova Components,2297,tonnes,PARTS,EV-0244,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Unit mismatch,Quarantined,
+ACT-0245,2025-12,West,Purchased textiles,Grove Textiles,2453,kg,TEXT,EV-0245,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,6.377800000000001
+ACT-0246,2025-12,South,Fleet diesel,Internal,13885,L,DIESEL,EV-0246,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,37.211800000000004
+ACT-0247,2025-12,South,Gas heating,Internal,26769,kWh,GAS,EV-0247,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Pending,Meter or fuel record,Evidence missing or pending review,Provisional,4.81842
+ACT-0248,2025-12,South,Grid electricity,Utility,56159,kWh,GRID_S,EV-0248,Grid electricity,kWh,0.56,Scope 2,2025,Illustrative training factor,Reviewed,Meter or fuel record,,Accepted,31.449040000000004
+ACT-0249,2025-12,South,Purchased steel,Aster Metals,-29987,kg,STEEL,EV-0249,Purchased steel,kg,1.9,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,Invalid quantity,Quarantined,
+ACT-0250,2025-12,South,Purchased packaging,Harbor Cartons,9710,kg,PACK,EV-0250,Purchased packaging,kg,0.75,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,7.2825
+ACT-0251,2025-12,South,Purchased electronics,Iris Circuits,4015,kg,PARTS,EV-0251,Purchased electronics,kg,4.2,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,16.863
+ACT-0252,2025-12,South,Purchased textiles,Lumen Fibers,5345,kg,TEXT,EV-0252,Purchased textiles,kg,2.6,Scope 3,2025,Illustrative training factor,Reviewed,Purchase record,,Accepted,13.897
+ACT-0127,2025-07,North,Fleet diesel,Internal,9731,L,DIESEL,EV-0127,Fleet diesel,L,2.68,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,
+ACT-0002,2025-01,North,Gas heating,Internal,19935,kWh,GAS,EV-0002,Gas heating,kWh,0.18,Scope 1,2025,Illustrative training factor,Reviewed,Meter or fuel record,Duplicate record ID,Quarantined,

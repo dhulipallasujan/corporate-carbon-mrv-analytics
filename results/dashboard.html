@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carbon inventory | Portfolio case study</title>
+<style>
+:root{--ink:#193641;--muted:#516975;--teal:#087f8c;--light:#e5f3f1;--bg:#f3f6f6;--line:#d6e2e3;--amber:#a35d0b;--red:#a63333}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,sans-serif}
+main{max-width:1220px;margin:auto;padding:30px 24px 50px}header{border-bottom:3px solid var(--teal);padding-bottom:20px;margin-bottom:22px}
+.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--teal);text-transform:uppercase}
+h1{font-size:clamp(30px,4vw,49px);line-height:1.12;margin:8px 0}h2{font-size:19px;margin:0 0 5px}p{margin:4px 0 12px}.muted,small{color:var(--muted)}
+.kpis,.grid{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,1fr);margin-bottom:14px}.grid{grid-template-columns:1fr 1fr}
+article{background:white;border:1px solid var(--line);border-radius:12px;padding:19px;min-width:0}
+.number{font-size:clamp(23px,3vw,35px);font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.track{height:14px;background:#e7eeee;border-radius:4px;overflow:hidden;display:flex;margin:6px 0 12px}.accepted{background:var(--teal)}.provisional{background:#d28a30}
+.line{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+svg{width:100%;height:auto;display:block}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:9px 7px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+select{border:1px solid var(--line);border-radius:6px;padding:8px;background:white;color:var(--ink);font:inherit}.wide{margin-top:14px}.scroll{overflow:auto;max-height:340px}.tag{font-size:12px;font-weight:600}.bad{color:var(--red)}.warn{color:var(--amber)}
+@media(max-width:760px){.kpis,.grid{grid-template-columns:1fr 1fr}.grid article{grid-column:1/-1}main{padding:18px 12px}}
+@media(max-width:420px){.kpis{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">Carbon analytics case study</div><h1>Corporate carbon inventory</h1>
+<p class="muted">2025 reporting year · Three manufacturing sites · Fictional training data</p></header>
+<section class="kpis" id="kpis" aria-label="Inventory indicators"></section>
+<section class="grid">
+<article><h2>Emissions by scope</h2><p class="muted">Calculated tonnes CO₂e, split by evidence status</p><div id="scope"></div>
+<small><span class="dot accepted"></span>Accepted &nbsp; <span class="dot provisional"></span>Provisional</small></article>
+<article><h2>Monthly emissions</h2><p class="muted">Calculable records, tCO₂e</p><div id="trend"></div></article>
+<article><h2>Purchased goods suppliers</h2><p class="muted">Included Scope 3 categories, tCO₂e</p><div id="suppliers"></div></article>
+<article><h2>Review status</h2><p class="muted">Record counts across the full input file</p><div id="quality"></div></article>
+</section>
+<article class="wide"><div class="line"><h2>Review queue</h2><label>Filter <select id="filter"><option>All</option><option>Provisional</option><option>Quarantined</option></select></label></div>
+<p class="muted">Quarantined records are excluded from emissions totals. Provisional records remain in calculated totals.</p>
+<div class="scroll"><table><thead><tr><th>Record</th><th>Site</th><th>Status</th><th>Issue</th></tr></thead><tbody id="queue"></tbody></table></div></article>
+<p class="muted wide">Illustrative factors and synthetic evidence states. This dashboard does not establish independent verification or carbon-credit eligibility.</p>
+</main>
+<script>
+const d={"rows": 254, "status_counts": {"Accepted": 222, "Provisional": 19, "Quarantined": 13}, "scope": [{"scope": "Scope 1", "status": "Accepted", "emissions_t": 1007.09792}, {"scope": "Scope 1", "status": "Provisional", "emissions_t": 104.69166}, {"scope": "Scope 2", "status": "Accepted", "emissions_t": 596.19728}, {"scope": "Scope 2", "status": "Provisional", "emissions_t": 86.94266}, {"scope": "Scope 3", "status": "Accepted", "emissions_t": 2080.71625}, {"scope": "Scope 3", "status": "Provisional", "emissions_t": 160.1724}], "monthly": [{"month": "2025-01", "scope": "Scope 1", "emissions_t": 96.454}, {"month": "2025-01", "scope": "Scope 2", "emissions_t": 56.31703}, {"month": "2025-01", "scope": "Scope 3", "emissions_t": 173.12225}, {"month": "2025-02", "scope": "Scope 1", "emissions_t": 103.99056}, {"month": "2025-02", "scope": "Scope 2", "emissions_t": 60.3246}, {"month": "2025-02", "scope": "Scope 3", "emissions_t": 221.3791}, {"month": "2025-03", "scope": "Scope 1", "emissions_t": 93.67138}, {"month": "2025-03", "scope": "Scope 2", "emissions_t": 55.27893}, {"month": "2025-03", "scope": "Scope 3", "emissions_t": 168.3416}, {"month": "2025-04", "scope": "Scope 1", "emissions_t": 98.1395}, {"month": "2025-04", "scope": "Scope 2", "emissions_t": 60.58241}, {"month": "2025-04", "scope": "Scope 3", "emissions_t": 191.33295}, {"month": "2025-05", "scope": "Scope 1", "emissions_t": 102.07714}, {"month": "2025-05", "scope": "Scope 2", "emissions_t": 58.95519}, {"month": "2025-05", "scope": "Scope 3", "emissions_t": 161.1295}, {"month": "2025-06", "scope": "Scope 1", "emissions_t": 94.90322}, {"month": "2025-06", "scope": "Scope 2", "emissions_t": 28.70679}, {"month": "2025-06", "scope": "Scope 3", "emissions_t": 216.973}, {"month": "2025-07", "scope": "Scope 1", "emissions_t": 70.7406}, {"month": "2025-07", "scope": "Scope 2", "emissions_t": 60.46649}, {"month": "2025-07", "scope": "Scope 3", "emissions_t": 177.92045}, {"month": "2025-08", "scope": "Scope 1", "emissions_t": 98.40054}, {"month": "2025-08", "scope": "Scope 2", "emissions_t": 62.3945}, {"month": "2025-08", "scope": "Scope 3", "emissions_t": 213.63485}, {"month": "2025-09", "scope": "Scope 1", "emissions_t": 59.02892}, {"month": "2025-09", "scope": "Scope 2", "emissions_t": 61.70003}, {"month": "2025-09", "scope": "Scope 3", "emissions_t": 177.3128}, {"month": "2025-10", "scope": "Scope 1", "emissions_t": 96.55832}, {"month": "2025-10", "scope": "Scope 2", "emissions_t": 58.15887}, {"month": "2025-10", "scope": "Scope 3", "emissions_t": 206.9585}, {"month": "2025-11", "scope": "Scope 1", "emissions_t": 96.50968}, {"month": "2025-11", "scope": "Scope 2", "emissions_t": 59.89074}, {"month": "2025-11", "scope": "Scope 3", "emissions_t": 186.6577}, {"month": "2025-12", "scope": "Scope 1", "emissions_t": 101.31572}, {"month": "2025-12", "scope": "Scope 2", "emissions_t": 60.36436}, {"month": "2025-12", "scope": "Scope 3", "emissions_t": 146.12595}], "suppliers": [{"supplier": "Aster Metals", "emissions_t": 771.3715}, {"supplier": "Cobalt Steel", "emissions_t": 522.8135}, {"supplier": "Iris Circuits", "emissions_t": 232.3482}, {"supplier": "Lumen Fibers", "emissions_t": 196.4794}, {"supplier": "Nova Components", "emissions_t": 187.5258}, {"supplier": "Grove Textiles", "emissions_t": 154.908}, {"supplier": "Harbor Cartons", "emissions_t": 99.4575}, {"supplier": "Maple Packaging", "emissions_t": 75.98475}], "issues": [{"record_id": "ACT-0002", "site": "North", "status": "Quarantined", "issues": "Duplicate record ID"}, {"record_id": "ACT-0019", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0037", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0038", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0057", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0061", "site": "South", "status": "Quarantined", "issues": "Unit mismatch"}, {"record_id": "ACT-0074", "site": "West", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0076", "site": "West", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0083", "site": "South", "status": "Quarantined", "issues": "Invalid quantity"}, {"record_id": "ACT-0095", "site": "West", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0097", "site": "West", "status": "Quarantined", "issues": "Unknown factor"}, {"record_id": "ACT-0111", "site": "North", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0114", "site": "West", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0122", "site": "South", "status": "Quarantined", "issues": "Unit mismatch"}, {"record_id": "ACT-0127", "site": "North", "status": "Quarantined", "issues": "Duplicate record ID"}, {"record_id": "ACT-0133", "site": "North", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0148", "site": "North", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0152", "site": "North", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0166", "site": "South", "status": "Quarantined", "issues": "Invalid quantity"}, {"record_id": "ACT-0171", "site": "North", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0183", "site": "South", "status": "Quarantined", "issues": "Unit mismatch"}, {"record_id": "ACT-0185", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0190", "site": "North", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0194", "site": "North", "status": "Quarantined", "issues": "Unknown factor"}, {"record_id": "ACT-0209", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0222", "site": "West", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0228", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0244", "site": "West", "status": "Quarantined", "issues": "Unit mismatch"}, {"record_id": "ACT-0247", "site": "South", "status": "Provisional", "issues": "Evidence missing or pending review"}, {"record_id": "ACT-0249", "site": "South", "status": "Quarantined", "issues": "Invalid quantity"}, {"record_id": "ACT-0127", "site": "North", "status": "Quarantined", "issues": "Duplicate record ID"}, {"record_id": "ACT-0002", "site": "North", "status": "Quarantined", "issues": "Duplicate record ID"}]};
+const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:1});
+const el=id=>document.getElementById(id);
+const total=d.scope.reduce((a,r)=>a+r.emissions_t,0);
+const accepted=d.scope.filter(r=>r.status==='Accepted').reduce((a,r)=>a+r.emissions_t,0);
+const s3=d.scope.filter(r=>r.scope==='Scope 3').reduce((a,r)=>a+r.emissions_t,0);
+for(const [label,value,note] of [['Calculated emissions',fmt(total),'tCO₂e, incl. provisional'],['Accepted emissions',fmt(accepted),'tCO₂e, reviewed evidence'],['Scope 3 share',fmt(100*s3/total)+'%','of calculated emissions'],['Records to review',fmt(d.rows-(d.status_counts.Accepted||0)),'provisional + quarantined']]){
+ const a=document.createElement('article'); const labelEl=document.createElement('div');labelEl.className='muted';labelEl.textContent=label;
+ const num=document.createElement('div');num.className='number';num.textContent=value;const sub=document.createElement('small');sub.textContent=note;a.append(labelEl,num,sub);el('kpis').append(a);
+}
+function bar(parent,label,value,parts,max){
+ const line=document.createElement('div');line.className='line';const l=document.createElement('span');l.textContent=label;const v=document.createElement('strong');v.textContent=value;line.append(l,v);
+ const track=document.createElement('div');track.className='track';
+ for(const [amount,cls] of parts){const s=document.createElement('span');s.className=cls;s.style.width=(max?100*amount/max:0)+'%';track.append(s);}parent.append(line,track);
+}
+const scopes=['Scope 1','Scope 2','Scope 3'];
+const scopeParts=scopes.map(scope=>['Accepted','Provisional'].map(status=>d.scope.filter(r=>r.scope===scope&&r.status===status).reduce((a,r)=>a+r.emissions_t,0)));
+const maxScope=Math.max(...scopeParts.map(p=>p[0]+p[1]));
+scopes.forEach((s,i)=>bar(el('scope'),s,fmt(scopeParts[i][0]+scopeParts[i][1]),[[scopeParts[i][0],'accepted'],[scopeParts[i][1],'provisional']],maxScope));
+const maxSupplier=Math.max(...d.suppliers.map(r=>r.emissions_t));
+d.suppliers.forEach(r=>bar(el('suppliers'),r.supplier,fmt(r.emissions_t),[[r.emissions_t,'accepted']],maxSupplier));
+for(const status of ['Accepted','Provisional','Quarantined']){const n=d.status_counts[status]||0;bar(el('quality'),status,String(n),[[n,status==='Accepted'?'accepted':'provisional']],d.rows);}
+const months=[...new Set(d.monthly.map(r=>r.month))].sort();
+const vals=months.map(m=>d.monthly.filter(r=>r.month===m).reduce((a,r)=>a+r.emissions_t,0));
+const max=Math.max(...vals)*1.12, X=i=>45+i*29, Y=v=>155-125*v/max;
+const svgNS='http://www.w3.org/2000/svg';const svg=document.createElementNS(svgNS,'svg');svg.setAttribute('viewBox','0 0 390 190');svg.setAttribute('role','img');svg.setAttribute('aria-label','Monthly calculated emissions trend');
+function shape(tag,attrs,text){const e=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;svg.append(e);}
+for(let j=0;j<=4;j++){const v=max*j/4;shape('line',{x1:45,x2:370,y1:Y(v),y2:Y(v),stroke:'#d6e2e3'});shape('text',{x:38,y:Y(v)+4,'text-anchor':'end','font-size':10,fill:'#516975'},fmt(v));}
+shape('polyline',{points:vals.map((v,i)=>X(i)+','+Y(v)).join(' '),fill:'none',stroke:'#087f8c','stroke-width':3,'stroke-linejoin':'round'});
+vals.forEach((v,i)=>{shape('circle',{cx:X(i),cy:Y(v),r:3,fill:'#087f8c'});shape('text',{x:X(i),y:174,'text-anchor':'middle','font-size':9,fill:'#516975'},months[i].slice(5));});el('trend').append(svg);
+function queue(){const body=el('queue');body.replaceChildren();const filter=el('filter').value;
+ for(const r of d.issues.filter(r=>filter==='All'||r.status===filter)){const tr=document.createElement('tr');for(const key of ['record_id','site','status','issues']){const td=document.createElement('td');td.textContent=r[key];if(key==='status')td.className=r.status==='Quarantined'?'tag bad':'tag warn';tr.append(td);}body.append(tr);}}
+el('filter').addEventListener('change',queue);queue();
+</script>
+</body></html>
